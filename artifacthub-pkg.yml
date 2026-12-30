@@ -3,10 +3,14 @@ name: headlamp-argocd
 displayName: ArgoCD Headlamp Plugin
 createdAt: "2026-04-21T00:00:00Z"
 description: >-
-  Headlamp plugin for ArgoCD visibility. Monitors ArgoCD Applications,
-  Rollouts, and health status. Read-only — no cluster write operations.
+  DEPRECATED and no longer maintained. Use the official Argo CD plugin for
+  Headlamp instead:
+  https://artifacthub.io/packages/headlamp/headlamp-plugins/headlamp_argocd
 license: Apache-2.0
 deprecated: true
+# Artifact Hub only re-indexes an already published version when its digest
+# changes, so this is what makes the deprecation of 0.1.3 show up there.
+digest: 0.1.3-deprecated
 homeURL: https://github.com/privilegedescalation/headlamp-argocd-plugin
 appVersion: "0.1.0"
 keywords:
@@ -17,6 +21,10 @@ keywords:
   - gitops
   - continuous-delivery
 links:
+  - name: Replacement - official Argo CD plugin for Headlamp
+    url: https://artifacthub.io/packages/headlamp/headlamp-plugins/headlamp_argocd
+  - name: Replacement source
+    url: https://github.com/headlamp-k8s/plugins/tree/main/argocd
   - name: Source
     url: https://github.com/privilegedescalation/headlamp-argocd-plugin
   - name: ArgoCD
@@ -32,5 +40,8 @@ annotations:
   headlamp/plugin/version-compat: ">=0.26"
   headlamp/plugin/distro-compat: "in-cluster"
 changes:
-  - kind: fixed
-    description: "Fix archive URL to point to GitHub v0.1.3 release and bump version"
+  - kind: deprecated
+    description: "Plugin is deprecated and no longer maintained; use the official Argo CD plugin for Headlamp"
+    links:
+      - name: Official Argo CD plugin for Headlamp
+        url: https://artifacthub.io/packages/headlamp/headlamp-plugins/headlamp_argocd
