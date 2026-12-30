@@ -15,12 +15,10 @@ Monitors ArgoCD Applications, Rollouts, and health status. Read-only — no clus
 
 ## Installation
 
-Install via Headlamp's built-in plugin installer (ArtifactHub):
-
-```bash
-# Install from Headlamp UI → Settings → Plugins → Add plugin
-# Search for "argocd" or paste the ArtifactHub URL
-```
+Do not install this plugin. Install the
+[official Argo CD plugin](https://artifacthub.io/packages/headlamp/headlamp-plugins/headlamp_argocd)
+from Headlamp's plugin catalog instead, and uninstall this one if you already
+have it.
 
 ## Development
 
